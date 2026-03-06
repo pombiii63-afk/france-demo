@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion in France | An Educational Journey</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for a magazine feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">LA MODE</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#intro">History</a></li>
+            <li><a href="#map">Regional</a></li>
+            <li><a href="#timeline">Timeline</a></li>
+            <li><a href="#designers">Designers</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Fashion in France</h1>
+            <p>A centuries-old legacy of elegance, innovation, and global leadership.</p>
+            <a href="#intro" class="cta-button">Explore the Legacy</a>
+        </div>
+    </header>
+
+    <!-- Introduction Section -->
+    <section id="intro" class="section intro-section">
+        <div class="container">
+            <span class="subtitle">L'Introduction</span>
+            <h2>The Heart of Global Style</h2>
+            <p>France has dictated the world's wardrobe since the 17th century. From the opulent courts of Versailles to the avant-garde runways of modern-day Paris, French fashion is more than clothing—it is an art form, a culture, and a cornerstone of global identity.</p>
+        </div>
+    </section>
+
+    <!-- Interactive Fashion Map Section -->
+    <section id="map" class="section map-section">
+        <div class="container">
+            <span class="subtitle">Regional Styles</span>
+            <h2>An Interactive Map of Heritage</h2>
+            <p>Hover over the regions to discover how geography and tradition shaped French style.</p>
+            
+            <div class="map-container">
+                <!-- Simplified Interactive Map -->
+                <div class="map-graphic">
+                    <div class="region-pin" data-region="paris" style="top: 25%; left: 50%;">Paris</div>
+                    <div class="region-pin" data-region="brittany" style="top: 30%; left: 15%;">Brittany</div>
+                    <div class="region-pin" data-region="alsace" style="top: 25%; left: 80%;">Alsace</div>
+                    <div class="region-pin" data-region="provence" style="top: 75%; left: 70%;">Provence</div>
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="Map Placeholder" class="map-bg">
+                </div>
+                
+                <div id="region-info" class="region-card">
+                    <h3>Select a region</h3>
+                    <p>Click or hover over the pins on the map to learn about regional fashion traditions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fashion Timeline -->
+    <section id="timeline" class="section timeline-section">
+        <div class="container">
+            <span class="subtitle">L'Évolution</span>
+            <h2>A Century of Style</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1700s</div>
+                    <div class="timeline-content">
+                        <h3>Royal Opulence</h3>
+                        <p>Under Louis XIV and later Marie Antoinette, the French court became the arbiter of taste. The <i>Robe à la Française</i> featured heavy silks, lace, and elaborate panniers.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1800s</div>
+                    <div class="timeline-content">
+                        <h3>The Birth of Haute Couture</h3>
+                        <p>Charles Frederick Worth established the first true couture house in Paris, transforming dressmaking from a craft into a prestigious industry.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1920s</div>
+                    <div class="timeline-content">
+                        <h3>The Modern Revolution</h3>
+                        <p>Coco Chanel liberated women from corsets, introducing the "Little Black Dress" and sporty, elegant simplicity using jersey fabrics.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">1950s</div>
+                    <div class="timeline-content">
+                        <h3>The New Look</h3>
+                        <p>Christian Dior's 1947 collection restored Paris as the world's fashion capital with cinched waists and voluminous, feminine skirts.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">Modern</div>
+                    <div class="timeline-content">
+                        <h3>Global Influence</h3>
+                        <p>Today, Paris Fashion Week remains the ultimate global stage for designers, blending heritage with high-tech sustainability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Famous Designers -->
+    <section id="designers" class="section designers-section">
+        <div class="container">
+            <span class="subtitle">Les Maîtres</span>
+            <h2>Icons of Design</h2>
+            <div class="designer-grid">
+                <div class="designer-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1539109132304-39155021aa39?auto=format&fit=crop&w=400&q=80');"></div>
+                    <h3>Coco Chanel</h3>
+                    <p>A pioneer who redefined femininity through simplicity. She introduced the concept of the modern woman: active, elegant, and free.</p>
+                </div>
+                <div class="designer-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=400&q=80');"></div>
+                    <h3>Christian Dior</h3>
+                    <p>The man who brought luxury back after the war. His "New Look" emphasized structure and opulence that captivated the world.</p>
+                </div>
+                <div class="designer-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=400&q=80');"></div>
+                    <h3>Yves Saint Laurent</h3>
+                    <p>A visionary who gave women "Le Smoking" tuxedo. He bridged the gap between haute couture and ready-to-wear.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Regional Gallery -->
+    <section class="section gallery-section">
+        <div class="container">
+            <span class="subtitle">Le Patrimoine</span>
+            <h2>Traditional Regional Clothing</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1549416878-b9ca95e26903?auto=format&fit=crop&w=500&q=80" alt="Breton Lace">
+                    <div class="overlay"><span>Breton Lace Headdresses</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1505944270255-bd2b68af383d?auto=format&fit=crop&w=500&q=80" alt="Provençal Fabrics">
+                    <div class="overlay"><span>Provençal Light Fabrics</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1471623197353-3474b834ef19?auto=format&fit=crop&w=500&q=80" alt="Alsatian Costume">
+                    <div class="overlay"><span>Alsatian Bows & Bodices</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>LA MODE</h3>
+                    <p>Education through the lens of French elegance.</p>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#map">Map</a></li>
+                    <li><a href="#timeline">Timeline</a></li>
+                </ul>
+            </div>
+            <p class="copyright">&copy; 2024 Fashion in France Educational Project. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
